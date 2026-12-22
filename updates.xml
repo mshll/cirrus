@@ -3,6 +3,23 @@
     <channel>
         <title>Umber</title>
         <item>
+            <title>0.10.0</title>
+            <pubDate>Tue, 22 Dec 2026 21:17:16 +0300</pubDate>
+            <link>https://trycirrus.app</link>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/mshll/cirrus/main/notes/Cirrus-0.10.0.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/mshll/cirrus/releases/download/v0.10.0/Cirrus.dmg" length="36356517" type="application/octet-stream" sparkle:edSignature="dcKo0iVnlBOWcKrjXAS2d9PIvoEZKe0LEWsnhTqB5sDQxyqycCPVmkGMkvPnd/KgMg7dZ82nR+FQEAZ5u7VyBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/mshll/cirrus/releases/download/v0.10.0/Cirrus35-33.delta" sparkle:deltaFrom="33" length="9649530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cDp1iBVfzU9XA8GvmNj7NIr5ElZkSr6UPHJfBOhopwAL8DNS7XEUedIGOKVFWTzdnLnyfZVVm7UTTAau0DqXDw=="/>
+                <enclosure url="https://github.com/mshll/cirrus/releases/download/v0.10.0/Cirrus35-32.delta" sparkle:deltaFrom="32" length="9760670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Dzx0LdIkT1/Mv9Udya4th0thtA+lgrNISwQoaXOeT7GUvr47VZ1WmMrCvUWcUX2rctjt573FytoZMaK7LVZNCg=="/>
+                <enclosure url="https://github.com/mshll/cirrus/releases/download/v0.10.0/Cirrus35-30.delta" sparkle:deltaFrom="30" length="9857950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rGW8n0LkQJeziNBQ+GNzLAlpDHyBCEledSceI4OosSSDHrHSe6YNeV4/99QNBB7FJF3LtW+a19TKmhPtGAEkDQ=="/>
+                <enclosure url="https://github.com/mshll/cirrus/releases/download/v0.10.0/Cirrus35-29.delta" sparkle:deltaFrom="29" length="10442974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OH28tjtXuR4FppmT+fa/8DcNNl8rq8ket7qlSWtFO9UGccy3fEWSYzdTAs+rU+F6fRcG32wxuAlfQbPhMzuBBQ=="/>
+                <enclosure url="https://github.com/mshll/cirrus/releases/download/v0.10.0/Cirrus35-25.delta" sparkle:deltaFrom="25" length="10655950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ojA5HgOdaz5qPQXYPbQ4NFfVlsrg+iitXjCGSjkrZs2lscY5XqxwEpPiGK2KIZqkPugKlYOlvYi/BAHOSlhfAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.0</title>
             <pubDate>Tue, 17 Nov 2026 23:01:47 +0300</pubDate>
             <link>https://trycirrus.app</link>
